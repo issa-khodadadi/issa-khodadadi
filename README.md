@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 Learner<br>👯 Looking to collaborate on backend/AI projects<br>🌱 I’m currently learning Software Architecture AND Machine Learning
+🔭 Learner<br>
 
 
 ## 🌐 Socials:
